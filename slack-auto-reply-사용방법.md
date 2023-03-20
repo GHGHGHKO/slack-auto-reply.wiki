@@ -3,6 +3,7 @@
 ![image](https://user-images.githubusercontent.com/26823834/226323397-6ff1a6ee-83f1-4739-9508-77f2d0e7f621.png)
 
 2. fork 된 repository에 접속합니다.
+
 ![image](https://user-images.githubusercontent.com/26823834/226323622-dce87c70-13c5-4013-9bd0-f4d4ce5eb9af.png)
 
 3. Settings -> Secrets and variables -> Actions 에 접속합니다.
