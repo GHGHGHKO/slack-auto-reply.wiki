@@ -5,12 +5,11 @@
 2. fork 된 repository에 접속합니다.  
 ![image](https://user-images.githubusercontent.com/26823834/226323622-dce87c70-13c5-4013-9bd0-f4d4ce5eb9af.png)
 
-3. Settings -> Secrets and variables -> Actions 에 접속합니다.
+3. Settings -> Secrets and variables -> Actions 에 접속합니다.  
+![image](https://user-images.githubusercontent.com/26823834/226323686-46a220ad-5cc7-4662-ab1d-56a682248dc8.png)  
+![image](https://user-images.githubusercontent.com/26823834/226323852-ca1f9bf8-d2eb-4c87-a71d-042d64f0b7ab.png)  
 
-![image](https://user-images.githubusercontent.com/26823834/226323686-46a220ad-5cc7-4662-ab1d-56a682248dc8.png)
-![image](https://user-images.githubusercontent.com/26823834/226323852-ca1f9bf8-d2eb-4c87-a71d-042d64f0b7ab.png)
-
-4. New repository secret 을 클릭합니다.
+4. New repository secret 을 클릭합니다.  
 
 ![image](https://user-images.githubusercontent.com/26823834/226323920-8ee2da51-5207-4495-af2c-06ed0525dbf2.png)
 
