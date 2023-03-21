@@ -1,6 +1,6 @@
 # 채널의 코드 구하기
 
-정보는 [링크](https://github.com/GHGHGHKO/slack-auto-reply#%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-github-secrets-%EB%AA%A9%EB%A1%9D)와 같습니다.
+필요한 정보는 [링크](https://github.com/GHGHGHKO/slack-auto-reply#%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-github-secrets-%EB%AA%A9%EB%A1%9D)와 같습니다.
 
 ### channel
 채널 명의 코드입니다. (여기는-테스트-채널입니다. 의 코드 ex,  C34UF656MPX)  
