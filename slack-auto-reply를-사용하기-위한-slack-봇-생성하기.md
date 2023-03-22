@@ -28,6 +28,21 @@ OAuth Tokens for Your Workspace로 이동합니다.
 Install to Workspace를 클릭합니다.  
 ![image](https://user-images.githubusercontent.com/26823834/226894797-dd0e0461-9938-45e6-a7df-e7f0c5d8df2f.png)  
 
+### 앱에 설치할 봇 사용자가 없습니다.
 만약 xxx 앱에 설치할 봇 사용자가 없습니다.  
-라는 경고가 나오면
+라는 경고가 나오면  
+![image](https://user-images.githubusercontent.com/26823834/226897116-daf37801-be61-4f57-a9f4-cb59acb7985b.png)  
+
+Features -> App Home -> App Display Name -> Edit을 클릭합니다.  
+![image](https://user-images.githubusercontent.com/26823834/226897525-0495d320-6e1c-4477-8705-1a0b0a45a0c3.png)  
+
+Display Name (Bot Name)과 Default username을 입력합니다.  
+![image](https://user-images.githubusercontent.com/26823834/226897790-66153c09-36ad-48c9-9abe-8f87c1fc6b2a.png)  
+
+다시 Install to Workspace을 클릭합니다.  
+![image](https://user-images.githubusercontent.com/26823834/226897981-22d4deb7-a785-4a6e-954e-f9ff5eb12442.png)  
+
+OAuth Token 발급에 성공했습니다.  
+![image](https://user-images.githubusercontent.com/26823834/226898198-a012931e-6704-4289-b10d-69f15321fa3b.png)
+
 
