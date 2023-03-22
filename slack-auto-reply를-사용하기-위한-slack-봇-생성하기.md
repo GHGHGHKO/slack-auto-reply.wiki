@@ -26,5 +26,8 @@ chat:write - 채널에 thread를 달기 위해 사용합니다.
 
 OAuth Tokens for Your Workspace로 이동합니다.  
 Install to Workspace를 클릭합니다.  
-![image](https://user-images.githubusercontent.com/26823834/226894797-dd0e0461-9938-45e6-a7df-e7f0c5d8df2f.png)
+![image](https://user-images.githubusercontent.com/26823834/226894797-dd0e0461-9938-45e6-a7df-e7f0c5d8df2f.png)  
+
+만약 xxx 앱에 설치할 봇 사용자가 없습니다.  
+라는 경고가 나오면
 
