@@ -5,6 +5,8 @@
 ### channel
 채널 명의 코드입니다. (여기는-테스트-채널입니다. 의 코드 ex,  C34UF656MPX)  
 코드는 slack -> 채널명 우클릭 -> 채널 세부정보 보기 -> 맨 아래로 스크롤 -> 채널 ID입니다.  (사진 추가 예정)
+![image](https://user-images.githubusercontent.com/26823834/226891328-61d9bde5-d7ac-4fae-a93e-e1b095ce4cf0.png)
+
 
 ### botCode
 해당 코드가 reply를 단 경우 thread를 달지 않기 위해 사용합니다.  
