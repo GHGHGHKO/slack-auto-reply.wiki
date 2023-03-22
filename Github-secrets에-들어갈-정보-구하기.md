@@ -17,10 +17,15 @@ botCode는 slack -> 앱 -> 봇 이름 우클릭 -> 앱 세부정보 보기 -> �
 
 
 ### keys
-slack의 api를 사용하기 위한 key 입니다. (xoxb로 시작합니다.)  (사진 추가 예정)
+slack의 api를 사용하기 위한 key 입니다. (xoxb로 시작합니다.)  (사진 추가 예정)  
+[slack](https://api.slack.com/) 접속 -> Your Apps -> 원하는 App Name 선택 -> OAuth & Permissions -> OAuth Tokens for Your Workspace -> Bot User OAuth Token 복사  
+![image](https://user-images.githubusercontent.com/26823834/226892927-56963921-ba86-452f-9811-c4930b6e0aa4.png)
+
 
 ### channelName
-chat.postMessage slack API를 사용 할 때 채널 명을 입력해야 합니다. (ex, 여기는-테스트-채널입니다.) (사진 추가 예정)  
+chat.postMessage slack API를 사용 할 때 채널 명을 입력해야 합니다. (ex, 새로운-봇-테스트)  
+![image](https://user-images.githubusercontent.com/26823834/226893008-5982b36b-85e2-4a0f-bd20-3bd537167647.png)
+
 
 ### text
 thread에 달고 싶은 내용을 입력하면 됩니다.
