@@ -12,7 +12,7 @@
 ### botCode
 해당 코드가 reply를 단 경우 thread를 달지 않기 위해 사용합니다.  
 botCode는 slack -> 앱 -> 봇 이름 우클릭 -> 앱 세부정보 보기 -> 멤버 ID입니다. (사진 추가 예정)
-![image](https://user-images.githubusercontent.com/26823834/226892088-e6beb387-da8c-4a6d-a646-e42eec901eb0.png)
+![image](https://user-images.githubusercontent.com/26823834/226892088-e6beb387-da8c-4a6d-a646-e42eec901eb0.png)  
 ![image](https://user-images.githubusercontent.com/26823834/226892204-b229c2f4-e747-4810-b399-689e608cb28a.png)
 
 
